@@ -1,6 +1,6 @@
 # Olá, eu sou o Braian! 👋
 
-### Desenvolvedor Full Stack Pleno | Inovação & Soluções Web
+### Desenvolvedor Full Stack Pleno | PHP, Laravel, Vue.js, TypeScript, Java & Spring Boot
 
 Sou um desenvolvedor apaixonado por arquitetura de software, automação e por construir aplicações web robustas. Tenho focado bastante em criar ecossistemas eficientes.
 
@@ -17,7 +17,8 @@ Sou um desenvolvedor apaixonado por arquitetura de software, automação e por c
 
 ##  Sobre mim
 
--  Atualmente trabalhando com desenvolvimento focado em **Inovação**.
+-  Desenvolvedor Full Stack com experiência em PHP/Laravel, Vue.js, TypeScript, Java/Spring Boot e Angular, APIs REST, SQL e Docker.
+-  Projeto em destaque: **[Acadêmico RAG](https://github.com/bardodb/academico-rag)**, sistema RAG com execução local (FastAPI, Ollama, Qdrant, busca híbrida e testes automatizados).
 -  Cursando **Análise e Desenvolvimento de Sistemas**.
 
 ###  Minhas Estatísticas
@@ -34,7 +35,10 @@ Sou um desenvolvedor apaixonado por arquitetura de software, automação e por c
   <a href="https://www.linkedin.com/in/braian-patrike-vidal-sins/" target="_blank">
     <img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank">
   </a>
-  <a href="mailto:bsins198@gmail.com">
+  <a href="mailto:braianpatrike.sins@gmail.com">
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" target="_blank">
+  </a>
+  <a href="https://braiansins.me" target="_blank">
+    <img src="https://img.shields.io/badge/Portf%C3%B3lio-braiansins.me-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white" target="_blank">
   </a>
 </p>
